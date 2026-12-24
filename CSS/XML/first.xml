@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE address SYSTEM "address.dtd">
+
+<address>
+    <name>Gaurav Singh</name>
+    <company>Google</company>
+    <phone>1234567</phone>
+</address>

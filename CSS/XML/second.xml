@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<!DOCTYPE address[
+    <!ELEMENT address (name, company, phone)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT company (#PCDATA)>
+    <!ELEMENT phone (#PCDATA)>
+]>
+
+<address>
+    <name>Gaurav Singh</name>
+    <company>Google</company>
+    <phone>1234567</phone>
+</address>
